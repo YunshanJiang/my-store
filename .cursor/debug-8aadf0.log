@@ -1,0 +1,13 @@
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939373273}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939373743}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939373746}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939426036}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939471736}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939471737}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939471854}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939471855}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939471860}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939471861}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939653930}
+{"sessionId":"8aadf0","runId":"pre-fix","hypothesisId":"H1","location":"app/page.tsx:App","message":"App render","data":{"hasUser":false},"timestamp":1771939653932}
+{"sessionId":"8aadf0","runId":"supabase-init","hypothesisId":"H2","location":"app/page.tsx:setupClient","message":"Supabase client created","data":{"hasClient":true},"timestamp":1771942921155}
